@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tautbench"
+version = "0.1.0"
+description = "Rigorous benchmark of ML interatomic potentials and implicit solvation on aqueous tautomer energetics"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scipy>=1.11",
+    "pyyaml>=6.0",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "ase>=3.22",
+    "tqdm>=4.66",
+    "pyarrow>=14.0",
+]
+
+[project.optional-dependencies]
+chem = [
+    "rdkit>=2023.9",
+]
+mlip = [
+    "torch>=2.1",
+    "mace-torch>=0.3.6",
+    "aimnet[ase]>=0.1.0",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+tautbench-curate = "tautbench.curate:main"
+tautbench-run = "tautbench.run_pipeline:main"
+tautbench-eval = "tautbench.evaluate:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

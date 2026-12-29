@@ -1,0 +1,29 @@
+column,method,tautomer_class,n_pairs,mae_kcal,rmse_kcal
+dg_mmff_kcal,MMFF94s (Gas),amine_imine,2,10.023214225109168,12.626821681750782
+dg_mmff_kcal,MMFF94s (Gas),heteroaromatic_NH,2,11.310160553286378,13.925245166221279
+dg_mmff_kcal,MMFF94s (Gas),keto_enol,1,19.221407203327097,19.221407203327097
+dg_mmff_kcal,MMFF94s (Gas),lactam_lactim,5,12.224648749851575,12.616558997139883
+dg_xtb_gas_kcal,GFN2-xTB (Gas),amine_imine,2,4.165404972170473,4.165429628731851
+dg_xtb_gas_kcal,GFN2-xTB (Gas),heteroaromatic_NH,2,0.8371312279639824,1.012919263179929
+dg_xtb_gas_kcal,GFN2-xTB (Gas),keto_enol,1,9.241359673447732,9.241359673447732
+dg_xtb_gas_kcal,GFN2-xTB (Gas),lactam_lactim,5,5.056462905634689,5.6711674702666794
+dg_xtb_alpb_kcal,GFN2-xTB + ALPB,amine_imine,2,2.1542119082581848,2.405060355806726
+dg_xtb_alpb_kcal,GFN2-xTB + ALPB,heteroaromatic_NH,2,0.907351999333514,1.280792244811722
+dg_xtb_alpb_kcal,GFN2-xTB + ALPB,keto_enol,1,8.023786858757376,8.023786858757376
+dg_xtb_alpb_kcal,GFN2-xTB + ALPB,lactam_lactim,5,2.1223645336447223,2.6556504899210402
+dg_mace_off_sp_gas_kcal,"MACE-OFF23 (Gas, SP)",amine_imine,2,6.115419704720262,6.263708515983141
+dg_mace_off_sp_gas_kcal,"MACE-OFF23 (Gas, SP)",heteroaromatic_NH,2,1.3754275506915292,1.4782835663640845
+dg_mace_off_sp_gas_kcal,"MACE-OFF23 (Gas, SP)",keto_enol,1,6.93448076734785,6.93448076734785
+dg_mace_off_sp_gas_kcal,"MACE-OFF23 (Gas, SP)",lactam_lactim,5,6.017306985075121,7.640336309753513
+dg_mace_off_sp_alpb_kcal,MACE-OFF23 + ALPB (SP),amine_imine,2,3.4947547646064776,4.618481769926198
+dg_mace_off_sp_alpb_kcal,MACE-OFF23 + ALPB (SP),heteroaromatic_NH,2,1.1597495222929863,1.44427403144546
+dg_mace_off_sp_alpb_kcal,MACE-OFF23 + ALPB (SP),keto_enol,1,6.42784915631637,6.42784915631637
+dg_mace_off_sp_alpb_kcal,MACE-OFF23 + ALPB (SP),lactam_lactim,5,3.4152795084216634,4.861688420839888
+dg_aimnet2_sp_gas_kcal,"AIMNet2 (Gas, SP)",amine_imine,2,5.610273576070904,5.791877730989711
+dg_aimnet2_sp_gas_kcal,"AIMNet2 (Gas, SP)",heteroaromatic_NH,2,1.0326135218783747,1.2857582427328018
+dg_aimnet2_sp_gas_kcal,"AIMNet2 (Gas, SP)",keto_enol,1,4.363588096341118,4.363588096341118
+dg_aimnet2_sp_gas_kcal,"AIMNet2 (Gas, SP)",lactam_lactim,5,6.658706823152025,8.14612318987145
+dg_aimnet2_sp_alpb_kcal,AIMNet2 + ALPB (SP),amine_imine,2,3.578864862959017,4.373783821549195
+dg_aimnet2_sp_alpb_kcal,AIMNet2 + ALPB (SP),heteroaromatic_NH,2,1.3103510008368175,1.490911686240767
+dg_aimnet2_sp_alpb_kcal,AIMNet2 + ALPB (SP),keto_enol,1,4.837631561909802,4.837631561909802
+dg_aimnet2_sp_alpb_kcal,AIMNet2 + ALPB (SP),lactam_lactim,5,3.6898658570996488,5.182985447943204

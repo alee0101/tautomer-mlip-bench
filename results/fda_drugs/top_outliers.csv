@@ -1,0 +1,11 @@
+pair_id,tautomer_class,formula,t1_smiles_canon,t2_smiles_canon,dg_exp_kcal,dg_xtb_alpb_kcal,signed_error_kcal,abs_error_kcal
+drug_piroxicam,keto_enol,C15H13N3O4S,CN1C(C(=O)Nc2ccccn2)=C(O)c2ccccc2S1(=O)=O,CN1C(C(=O)Nc2ccccn2)C(=O)c2ccccc2S1(=O)=O,2.5,10.523786858757376,8.023786858757376,8.023786858757376
+drug_5fluorouracil,lactam_lactim,C4H3FN2O2,O=c1nc(O)c(F)c[nH]1,O=c1[nH]cc(F)c(=O)[nH]1,-5.4,-10.050058975670254,-4.6500589756702535,4.6500589756702535
+drug_2aminopyridine_hinge,amine_imine,C5H6N2,N=c1cccc[nH]1,Nc1ccccn1,-7.2,-10.423644640781276,-3.223644640781276,3.223644640781276
+drug_barbital,lactam_lactim,C8H12N2O3,CCC1(CC)C(=O)N=C(O)NC1=O,CCC1(CC)C(=O)NC(=O)NC1=O,-6.0,-9.042753598190757,-3.0427535981907567,3.0427535981907567
+drug_histamine_neutral,heteroaromatic_NH,C5H9N3,NCCc1cnc[nH]1,NCCc1c[nH]cn1,-0.8,1.0113105844884558,1.8113105844884558,1.8113105844884558
+drug_allopurinol,lactam_lactim,C5H4N4O,Oc1ncnc2[nH]ncc12,O=c1[nH]cnc2[nH]ncc12,-4.8,-3.0484263858306804,1.7515736141693194,1.7515736141693194
+drug_acyclovir_core,lactam_lactim,C5H5N5O,Nc1nc(O)c2nc[nH]c2n1,Nc1nc2[nH]cnc2c(=O)[nH]1,-4.6,-3.454349560666742,1.1456504393332576,1.1456504393332576
+drug_cytosine_core,amine_imine,C4H5N3O,N=c1cc[nH]c(=O)[nH]1,Nc1cc[nH]c(=O)n1,-5.5,-6.584779175735093,-1.0847791757350933,1.0847791757350933
+drug_6mercaptopurine,lactam_lactim,C5H4N4S,Sc1ncnc2[nH]cnc12,S=c1[nH]cnc2[nH]cnc12,-3.8,-3.7782139591399755,0.021786040860024336,0.021786040860024336
+drug_cimetidine_ring,heteroaromatic_NH,C6H10N2S,CSCc1nc[nH]c1C,CSCc1[nH]cnc1C,0.8,0.8033934141785721,0.003393414178572085,0.003393414178572085

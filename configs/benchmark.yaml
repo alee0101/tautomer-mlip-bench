@@ -1,0 +1,40 @@
+# Configuration for Tautomer MLIP & Implicit Solvation Benchmark
+temperature_K: 298.15
+random_seed: 42
+
+data:
+  tautobase_subset_url: "https://raw.githubusercontent.com/choderalab/tautomer-data/main/data/input/b3lyp_tautobase_subset.txt"
+  chodera_results_url: "https://raw.githubusercontent.com/choderalab/tautomer-data/main/data/results.csv"
+  raw_dir: "data/raw"
+  curated_csv: "data/curated/tautomer_pairs.csv"
+  curated_parquet: "data/curated/tautomer_pairs.parquet"
+
+conformers:
+  num_generate: 25          # Initial RDKit ETKDGv3 conformers per tautomer
+  rmsd_prune_thresh: 0.35   # Heavy-atom RMSD threshold in Angstrom
+  max_keep: 5               # Max conformers kept per tautomer after MMFF/xTB ranking
+  energy_window_kcal: 5.0   # Keep conformers within this window of global min
+
+xtb:
+  gfn_version: 2
+  solvent: "water"
+  solvation_model: "alpb"
+  opt_level: "normal"
+  threads: 2
+  stacksize: "4G"
+
+mlip:
+  device: "auto"            # "auto" -> cuda if available else cpu
+  mace_model: "medium"      # MACE-OFF23: small | medium | large
+  mace_dtype: "float64"
+  aimnet_model: "aimnet2"
+  opt_fmax: 0.02            # eV/Angstrom convergence criterion for ASE LBFGS
+  opt_max_steps: 250
+
+evaluation:
+  bootstrap_samples: 2000
+  dominant_threshold_kcal: 1.0
+  catastrophic_error_kcal: 2.0
+  top_outliers: 10
+  results_dir: "results"
+  figures_dir: "results/figures"
